@@ -1,0 +1,2 @@
+# Contributions / Contribuciones
+English and Spanish welcome. Provide reproducible evidence, expected behavior and limitations. Use synthetic examples and official references. Never publish account IDs, customer data, credentials, raw search terms containing personal information or diagnostic logs. Do not manufacture ad clicks or conversions. / Documenta evidencia y limitaciones; anonimiza ejemplos y no compartas secretos.
